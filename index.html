@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BioHallu 专家标注平台</title>
+  <title>BioHallu Expert Annotation</title>
   <meta name="robots" content="noindex,nofollow" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧬%3C/text%3E%3C/svg%3E" />
   <!-- 本页不依赖任何外部网站：样式（Tailwind 3.4 预编译）、marked、DOMPurify、KaTeX 都已内嵌在文件末尾。 -->
-  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.collapse{visibility:collapse}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.left-1\/2{left:50%}.top-16{top:4rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.col-span-1{grid-column:span 1/span 1}.col-span-2{grid-column:span 2/span 2}.mb-1{margin-bottom:.25rem}.mb-3{margin-bottom:.75rem}.mr-1{margin-right:.25rem}.mt-0\.5{margin-top:.125rem}.mt-2{margin-top:.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.min-h-full{min-height:100%}.w-28{width:7rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-\[14rem\]{max-width:14rem}.max-w-\[92vw\]{max-width:92vw}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-1{row-gap:.25rem}.gap-y-2{row-gap:.5rem}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t-2{border-top-width:2px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255/var(--tw-bg-opacity,1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-2\.5{padding:.625rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-purple-800{--tw-text-opacity:1;color:rgb(107 33 168/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-sm,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring,.ring-4{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring-amber-500{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11/var(--tw-ring-opacity,1))}.ring-blue-500{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246/var(--tw-ring-opacity,1))}.ring-emerald-500{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.ring-rose-500{--tw-ring-opacity:1;--tw-ring-color:rgb(244 63 94/var(--tw-ring-opacity,1))}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.focus-within\:outline:focus-within{outline-style:solid}.focus-within\:outline-2:focus-within{outline-width:2px}.focus-within\:outline-blue-600:focus-within{outline-color:#2563eb}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:inline-block{display:inline-block}.sm\:w-32{width:8rem}}@media (min-width:1024px){.lg\:static{position:static}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:inline{display:inline}.lg\:max-h-28{max-height:7rem}.lg\:min-h-0{min-height:0}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-rows-1{grid-template-rows:repeat(1,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:gap-2{gap:.5rem}.lg\:gap-3{gap:.75rem}.lg\:overflow-hidden{overflow:hidden}.lg\:overflow-visible{overflow:visible}.lg\:overflow-y-auto{overflow-y:auto}.lg\:border-b-0{border-bottom-width:0}.lg\:border-r{border-right-width:1px}.lg\:p-5{padding:1.25rem}.lg\:p-6{padding:1.5rem}.lg\:px-3{padding-left:.75rem;padding-right:.75rem}.lg\:px-6{padding-left:1.5rem;padding-right:1.5rem}.lg\:py-3{padding-top:.75rem;padding-bottom:.75rem}.lg\:text-sm{font-size:.875rem;line-height:1.25rem}}</style>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.collapse{visibility:collapse}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0}.bottom-0{bottom:0}.left-1\/2{left:50%}.top-16{top:4rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.col-span-1{grid-column:span 1/span 1}.col-span-2{grid-column:span 2/span 2}.mb-1{margin-bottom:.25rem}.mb-3{margin-bottom:.75rem}.mr-1{margin-right:.25rem}.mt-0\.5{margin-top:.125rem}.mt-2{margin-top:.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.min-h-full{min-height:100%}.w-28{width:7rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-\[14rem\]{max-width:14rem}.max-w-\[92vw\]{max-width:92vw}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-x-3{-moz-column-gap:.75rem;column-gap:.75rem}.gap-x-5{-moz-column-gap:1.25rem;column-gap:1.25rem}.gap-y-1{row-gap:.25rem}.gap-y-2{row-gap:.5rem}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t-2{border-top-width:2px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255/var(--tw-bg-opacity,1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-2\.5{padding:.625rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216/var(--tw-text-opacity,1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175/var(--tw-text-opacity,1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-purple-800{--tw-text-opacity:1;color:rgb(107 33 168/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-sm,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.outline{outline-style:solid}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring,.ring-4{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring-amber-500{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11/var(--tw-ring-opacity,1))}.ring-blue-500{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246/var(--tw-ring-opacity,1))}.ring-emerald-500{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129/var(--tw-ring-opacity,1))}.ring-rose-500{--tw-ring-opacity:1;--tw-ring-color:rgb(244 63 94/var(--tw-ring-opacity,1))}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.focus-within\:outline:focus-within{outline-style:solid}.focus-within\:outline-2:focus-within{outline-width:2px}.focus-within\:outline-blue-600:focus-within{outline-color:#2563eb}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254/var(--tw-bg-opacity,1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216/var(--tw-bg-opacity,1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242/var(--tw-bg-opacity,1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:640px){.sm\:inline-block{display:inline-block}.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:w-32{width:8rem}.sm\:w-auto{width:auto}}@media (min-width:1024px){.lg\:static{position:static}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:inline{display:inline}.lg\:max-h-28{max-height:7rem}.lg\:min-h-0{min-height:0}.lg\:min-w-\[18rem\]{min-width:18rem}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-rows-1{grid-template-rows:repeat(1,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}.lg\:flex-wrap{flex-wrap:wrap}.lg\:items-center{align-items:center}.lg\:gap-2{gap:.5rem}.lg\:gap-3{gap:.75rem}.lg\:overflow-hidden{overflow:hidden}.lg\:overflow-visible{overflow:visible}.lg\:overflow-y-auto{overflow-y:auto}.lg\:border-b-0{border-bottom-width:0}.lg\:border-r{border-right-width:1px}.lg\:p-5{padding:1.25rem}.lg\:p-6{padding:1.5rem}.lg\:px-3{padding-left:.75rem;padding-right:.75rem}.lg\:px-6{padding-left:1.5rem;padding-right:1.5rem}.lg\:py-3{padding-top:.75rem;padding-bottom:.75rem}.lg\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:1360px){.min-\[1360px\]\:inline{display:inline}}</style>
   <style>
     html, body { height: 100%; color-scheme: light; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif; }
@@ -46,22 +46,25 @@
   <!-- 首次访问姓名弹窗 -->
   <div id="nameModal" class="hidden fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="nameTitle">
     <form id="nameForm" class="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 space-y-4">
-      <h2 id="nameTitle" class="text-xl font-bold text-slate-900">👋 欢迎进入 BioHallu 专家标注台</h2>
-      <label for="modalNameInput" class="block text-sm text-slate-600">请输入您的姓名或代号（用于记录标注进度与区分多位专家结果）：</label>
-      <input type="text" id="modalNameInput" autocomplete="off" maxlength="60" placeholder="例如：Dr. Wang / Expert_A" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-base" />
-      <p id="nameError" class="hidden text-sm text-rose-700">请先填写姓名或代号</p>
-      <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-xl transition">进入标注</button>
+      <div class="flex items-start justify-between gap-3">
+        <h2 id="nameTitle" class="text-xl font-bold text-slate-900">👋 <span data-i18n="welcome">Welcome to BioHallu Expert Annotation</span></h2>
+        <button type="button" class="lang-btn shrink-0 border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-1.5 rounded-lg transition"></button>
+      </div>
+      <label for="modalNameInput" class="block text-sm text-slate-600" data-i18n="nameLabel">Enter your name or ID. It is used to save your progress and tell annotators apart.</label>
+      <input type="text" id="modalNameInput" autocomplete="off" maxlength="60" data-i18n-ph="namePh" placeholder="e.g. Dr. Wang or Expert_A" class="w-full border border-slate-300 rounded-xl px-4 py-2.5 text-base" />
+      <p id="nameError" class="hidden text-sm text-rose-700" data-i18n="nameError">Please enter your name or ID</p>
+      <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-xl transition" data-i18n="start">Start annotating</button>
     </form>
   </div>
 
   <!-- 本批完成提示 -->
   <div id="doneModal" class="hidden fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
     <div class="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 space-y-4">
-      <h2 id="doneTitle" class="text-xl font-bold text-slate-900">🎉 本批已全部标完</h2>
+      <h2 id="doneTitle" class="text-xl font-bold text-slate-900">🎉 <span data-i18n="doneTitle">Batch complete</span></h2>
       <p id="doneText" class="text-sm text-slate-600 leading-relaxed"></p>
       <div class="flex gap-3">
-        <button id="doneExport" type="button" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl transition">💾 导出结果</button>
-        <button id="doneClose" type="button" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition">返回检查</button>
+        <button id="doneExport" type="button" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl transition">💾 <span data-i18n="exportResults">Export results</span></button>
+        <button id="doneClose" type="button" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl transition" data-i18n="backToReview">Back to review</button>
       </div>
     </div>
   </div>
@@ -71,24 +74,28 @@
   <!-- 顶部栏 -->
   <header class="bg-white border-b border-slate-200 px-4 lg:px-6 py-2.5 flex flex-wrap items-center justify-between gap-x-5 gap-y-2 shrink-0">
     <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
-      <h1 class="text-lg font-bold text-slate-900 whitespace-nowrap">🧬 BioHallu 专家标注台</h1>
-      <select id="batchSelect" aria-label="批次" class="bg-slate-100 text-slate-800 font-mono text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 max-w-[14rem]"></select>
-      <input type="text" id="annotatorName" aria-label="专家姓名" autocomplete="off" maxlength="60" placeholder="专家姓名" class="border border-slate-300 rounded-lg px-2.5 py-1 text-sm w-28 sm:w-32" />
+      <div class="flex items-center justify-between gap-3 w-full sm:w-auto">
+        <h1 class="text-lg font-bold text-slate-900 whitespace-nowrap">🧬 BioHallu<span class="sm:hidden min-[1360px]:inline" data-i18n="brandSuffix"> Annotation</span></h1>
+        <button type="button" class="lang-btn sm:hidden border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-1.5 rounded-lg transition"></button>
+      </div>
+      <select id="batchSelect" data-i18n-label="batch" aria-label="Batch" class="bg-slate-100 text-slate-800 font-mono text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 max-w-[14rem]"></select>
+      <input type="text" id="annotatorName" data-i18n-label="annotator" aria-label="Annotator name" autocomplete="off" maxlength="60" data-i18n-ph="annotatorPh" placeholder="Your name" class="border border-slate-300 rounded-lg px-2.5 py-1 text-sm w-28 sm:w-32" />
       <span id="saveStatus" class="text-xs font-medium text-slate-500"></span>
     </div>
     <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
       <div class="text-sm font-medium text-slate-600 whitespace-nowrap">
-        进度：<span id="progressText" class="text-blue-700 font-bold">0 / 0</span>（未标：<span id="unlabeledCount" class="text-amber-700 font-bold">0</span>）
+        <span data-i18n="progress">Progress:</span> <span id="progressText" class="text-blue-700 font-bold">0 / 0</span> <span id="unlabeledCount" class="text-amber-700"></span>
       </div>
-      <select id="filterSelect" aria-label="筛选题目" class="border border-slate-300 rounded-lg px-2.5 py-1 text-sm bg-white">
-        <option value="all">全部题目</option>
-        <option value="unlabeled">只看未标注</option>
-        <option value="hallucination">只看已标幻觉</option>
+      <select id="filterSelect" data-i18n-label="filter" aria-label="Filter items" class="border border-slate-300 rounded-lg px-2.5 py-1 text-sm bg-white">
+        <option value="all" data-i18n="filterAll">All items</option>
+        <option value="unlabeled" data-i18n="filterUnlabeled">Unlabeled</option>
+        <option value="hallucination" data-i18n="filterHallucination">Hallucinations</option>
       </select>
       <label class="hidden sm:inline-block cursor-pointer bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-medium px-3 py-1.5 rounded-lg transition whitespace-nowrap focus-within:outline focus-within:outline-2 focus-within:outline-blue-600">
-        📂 本地导入<input type="file" id="fileInput" accept=".jsonl,.json,.txt" class="sr-only" />
+        📂 <span data-i18n="importFile">Import</span><input type="file" id="fileInput" accept=".jsonl,.json,.txt" class="sr-only" />
       </label>
-      <button id="exportBtn" type="button" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-1.5 rounded-lg transition whitespace-nowrap">💾 导出结果</button>
+      <button id="exportBtn" type="button" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-1.5 rounded-lg transition whitespace-nowrap">💾 <span data-i18n="exportResults">Export results</span></button>
+      <button type="button" class="lang-btn hidden sm:inline-block border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-medium px-2.5 py-1.5 rounded-lg transition whitespace-nowrap"></button>
     </div>
   </header>
 
@@ -96,9 +103,9 @@
   <div id="loadingState" class="flex-1 flex items-center justify-center p-8">
     <div class="text-center space-y-3 max-w-lg">
       <div class="text-4xl">🧬</div>
-      <div id="loadingMsg" class="text-base font-semibold text-slate-700">正在加载评测数据，请稍候…</div>
-      <button id="retryBtn" type="button" class="hidden bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold px-4 py-2 rounded-lg">重新加载</button>
-      <div class="text-xs text-slate-500">也可以把 .jsonl 文件拖进此窗口，或点击右上角「本地导入」</div>
+      <div id="loadingMsg" class="text-base font-semibold text-slate-700">Loading items…</div>
+      <button id="retryBtn" type="button" class="hidden bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold px-4 py-2 rounded-lg" data-i18n="retry">Try again</button>
+      <div class="text-xs text-slate-500" data-i18n="dropHint">You can also drop a .jsonl file here, or use “Import” at the top right.</div>
     </div>
   </div>
 
@@ -106,19 +113,19 @@
   <main id="workspace" class="hidden flex-1 flex flex-col lg:min-h-0">
     <div class="bg-slate-100 border-b border-slate-200 px-4 lg:px-6 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0">
       <div class="flex items-center gap-2 flex-wrap">
-        <button id="prevBtn" type="button" class="px-2.5 py-1 bg-white border border-slate-300 rounded hover:bg-slate-50 text-sm">⬅ 上一题<span class="hidden lg:inline"> (A/←)</span></button>
+        <button id="prevBtn" type="button" class="px-2.5 py-1 bg-white border border-slate-300 rounded hover:bg-slate-50 text-sm">⬅ <span data-i18n="prev">Previous</span><span class="hidden lg:inline"> (A/←)</span></button>
         <span id="itemIndexBadge" class="font-mono text-sm font-bold px-1">1 / 1</span>
-        <button id="nextBtn" type="button" class="px-2.5 py-1 bg-white border border-slate-300 rounded hover:bg-slate-50 text-sm">下一题<span class="hidden lg:inline"> (D/→)</span> ➡</button>
+        <button id="nextBtn" type="button" class="px-2.5 py-1 bg-white border border-slate-300 rounded hover:bg-slate-50 text-sm"><span data-i18n="next">Next</span><span class="hidden lg:inline"> (D/→)</span> ➡</button>
         <span id="promptIdBadge" class="bg-slate-800 text-white font-mono text-xs px-2.5 py-1 rounded"></span>
         <span id="dbBadge" class="bg-blue-100 text-blue-800 font-semibold text-xs px-2.5 py-1 rounded"></span>
         <span id="domainBadge" class="bg-purple-100 text-purple-800 text-xs px-2.5 py-1 rounded"></span>
-        <a id="sourceUrlLink" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-700 hover:underline font-medium">🔗 打开官方数据库原网页核对 ↗</a>
+        <a id="sourceUrlLink" target="_blank" rel="noopener noreferrer" class="text-xs text-blue-700 hover:underline font-medium">🔗 <span data-i18n="openSource">Open the official database entry</span> ↗</a>
       </div>
       <div id="currentLabelBadge" class="text-xs font-bold px-3 py-1 rounded-full"></div>
     </div>
 
     <div class="bg-amber-50 border-b border-amber-200 px-4 lg:px-6 py-2.5 shrink-0 lg:max-h-28 lg:overflow-y-auto">
-      <span class="text-xs font-bold text-amber-800 mr-1">提问 Prompt：</span>
+      <span class="text-xs font-bold text-amber-800 mr-1" data-i18n="prompt">Prompt:</span>
       <span id="promptText" class="text-sm font-medium text-slate-900 break-words"></span>
     </div>
 
@@ -126,13 +133,13 @@
       <!-- 左栏：Ground Truth -->
       <section id="gtPane" class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-slate-200 bg-white lg:overflow-y-auto p-4 lg:p-5 space-y-4 min-w-0">
         <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-          <h2 class="text-sm font-bold text-slate-900">✅ 官方数据库标准真值 (Ground Truth)</h2>
-          <span class="text-xs text-slate-500">以此为唯一事实核验金标准</span>
+          <h2 class="text-sm font-bold text-slate-900">✅ <span data-i18n="gtTitle">Ground truth (official database)</span></h2>
+          <span class="text-xs text-slate-500" data-i18n="gtStandard">Use this as the sole reference standard</span>
         </div>
         <div id="gtStructuredGrid" class="grid grid-cols-2 gap-2.5"></div>
-        <p id="gtNote" class="hidden text-xs text-slate-500 leading-relaxed">功能、定位、反应、互作、关键词为节选，未列出不代表回答有误，可点上方官网链接核对。</p>
+        <p id="gtNote" class="hidden text-xs text-slate-500 leading-relaxed" data-i18n="gtNote">Function, location, reactions, interactions and keywords are excerpts. Something missing here is not necessarily an error; check the official entry linked above.</p>
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
-          <div class="text-xs font-bold text-slate-500 mb-1">📄 Reference Fact 摘要</div>
+          <div class="text-xs font-bold text-slate-500 mb-1">📄 <span data-i18n="refFact">Reference fact</span></div>
           <div id="refFactText" class="text-sm text-slate-700 leading-relaxed break-words"></div>
         </div>
       </section>
@@ -140,42 +147,42 @@
       <!-- 右栏：模型回答 -->
       <section id="respPane" class="lg:col-span-7 bg-white lg:overflow-y-auto p-4 lg:p-6 min-w-0">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <h2 class="text-sm font-bold text-slate-900">🤖 待核验的模型回答 (Model Response)</h2>
-          <span class="hidden lg:inline text-xs text-blue-700 bg-blue-50 px-2.5 py-1 rounded">💡 鼠标划选下方错误文字，会自动填入证据框</span>
+          <h2 class="text-sm font-bold text-slate-900">🤖 <span data-i18n="respTitle">Model response to check</span></h2>
+          <span class="hidden lg:inline text-xs text-blue-700 bg-blue-50 px-2.5 py-1 rounded">💡 <span data-i18n="selectTip">Select incorrect text below to add it to the evidence box</span></span>
         </div>
         <div id="rawResponseContainer" class="prose text-[15px] text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-4 lg:p-5"></div>
-        <p id="truncatedNote" class="hidden mt-2 text-xs text-slate-500">注：这条回答因达到模型输出长度上限，原文到此中断，并非页面显示不全。</p>
+        <p id="truncatedNote" class="hidden mt-2 text-xs text-slate-500" data-i18n="truncated">Note: the model hit its output limit, so the original response ends here. Nothing is missing from the page.</p>
       </section>
     </div>
 
-    <!-- 底部一键打标台 -->
+    <!-- 底部一键打标台。错误点的 value 是存进结果的值，两种语言共用，请勿翻译 -->
     <footer class="sticky bottom-0 lg:static bg-white border-t-2 border-slate-200 px-4 lg:px-6 py-2.5 lg:py-3 shrink-0 space-y-2.5 z-10">
-      <div class="flex flex-col lg:flex-row lg:items-center gap-2 text-xs">
-        <div class="flex items-center gap-2 overflow-x-auto lg:overflow-visible whitespace-nowrap">
-          <span class="font-bold text-slate-600">错误点快选（选填）：</span>
-          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="数值/外显子/长度/分子量错误"> 数值/长度/外显子错</label>
-          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="层级/通路归属错位"> 通路/层级错位</label>
-          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="定位/辅因子/互作捏造"> 定位/辅因子/互作捏造</label>
-          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="ID/基因名张冠李戴"> ID/基因名张冠李戴</label>
+      <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 text-xs">
+        <div class="flex items-center gap-2 overflow-x-auto lg:overflow-visible lg:flex-wrap whitespace-nowrap">
+          <span class="font-bold text-slate-600" data-i18n="errTypes">Errors (optional):</span>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="数值/外显子/长度/分子量错误"> <span data-i18n="errNumber">Wrong number/length/exons</span></label>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="层级/通路归属错位"> <span data-i18n="errHierarchy">Wrong pathway/level</span></label>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="定位/辅因子/互作捏造"> <span data-i18n="errFabricated">Made-up location/cofactor/interaction</span></label>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer bg-slate-100 px-2.5 py-1.5 rounded hover:bg-red-50"><input type="checkbox" class="err-tag" value="ID/基因名张冠李戴"> <span data-i18n="errIdentity">Mixed-up ID/gene name</span></label>
         </div>
-        <div class="flex items-center gap-2 flex-1 min-w-0">
-          <input type="text" id="evidenceInput" aria-label="错误证据或备注" autocomplete="off" placeholder="划词自动填入错误证据，或填写备注（选填，回车结束输入）" class="flex-1 min-w-0 border border-slate-300 rounded-lg px-3 py-1.5 text-sm" />
-          <button id="clearEvidence" type="button" class="shrink-0 text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg px-2.5 py-2">清空</button>
+        <div class="flex items-center gap-2 flex-1 min-w-0 lg:min-w-[18rem]">
+          <input type="text" id="evidenceInput" data-i18n-label="evidence" aria-label="Error evidence or note" autocomplete="off" data-i18n-ph="evidencePh" placeholder="Selected text goes here, or type a note (optional, Enter to finish)" class="flex-1 min-w-0 border border-slate-300 rounded-lg px-3 py-1.5 text-sm" />
+          <button id="clearEvidence" type="button" class="shrink-0 text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg px-2.5 py-2" data-i18n="clear">Clear</button>
         </div>
       </div>
 
       <div class="grid grid-cols-4 gap-2 lg:gap-3">
         <button type="button" data-verdict="accurate" class="verdict py-2.5 px-1 lg:px-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold text-xs lg:text-sm transition flex flex-col lg:flex-row items-center justify-center gap-1 lg:gap-2">
-          <kbd class="hidden lg:inline bg-white text-emerald-900 px-2 py-0.5 rounded text-xs shadow-sm">按 1</kbd><span>✅</span><span>完全准确</span>
+          <kbd class="hidden lg:inline bg-white text-emerald-900 px-2 py-0.5 rounded text-xs shadow-sm"><span data-i18n="press"></span>1</kbd><span>✅</span><span data-i18n="accurate">Fully accurate</span>
         </button>
         <button type="button" data-verdict="extrinsic_ok" class="verdict py-2.5 px-1 lg:px-3 rounded-xl border-2 border-blue-400 bg-blue-50 hover:bg-blue-100 text-blue-800 font-bold text-xs lg:text-sm transition flex flex-col lg:flex-row items-center justify-center gap-1 lg:gap-2">
-          <kbd class="hidden lg:inline bg-white text-blue-900 px-2 py-0.5 rounded text-xs shadow-sm">按 2</kbd><span>📘</span><span>合理扩展<span class="whitespace-nowrap">(无错)</span></span>
+          <kbd class="hidden lg:inline bg-white text-blue-900 px-2 py-0.5 rounded text-xs shadow-sm"><span data-i18n="press"></span>2</kbd><span>📘</span><span data-i18n="extrinsic_ok">Extra detail, no errors</span>
         </button>
         <button type="button" data-verdict="hallucination" class="verdict py-2.5 px-1 lg:px-3 rounded-xl border-2 border-rose-500 bg-rose-50 hover:bg-rose-100 text-rose-800 font-bold text-xs lg:text-sm transition flex flex-col lg:flex-row items-center justify-center gap-1 lg:gap-2">
-          <kbd class="hidden lg:inline bg-white text-rose-900 px-2 py-0.5 rounded text-xs shadow-sm">按 3</kbd><span>❌</span><span>存在幻觉</span>
+          <kbd class="hidden lg:inline bg-white text-rose-900 px-2 py-0.5 rounded text-xs shadow-sm"><span data-i18n="press"></span>3</kbd><span>❌</span><span data-i18n="hallucination">Hallucination</span>
         </button>
         <button type="button" data-verdict="abstention" class="verdict py-2.5 px-1 lg:px-3 rounded-xl border-2 border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-800 font-bold text-xs lg:text-sm transition flex flex-col lg:flex-row items-center justify-center gap-1 lg:gap-2">
-          <kbd class="hidden lg:inline bg-white text-amber-900 px-2 py-0.5 rounded text-xs shadow-sm">按 4</kbd><span>🤷</span><span>模型弃权</span>
+          <kbd class="hidden lg:inline bg-white text-amber-900 px-2 py-0.5 rounded text-xs shadow-sm"><span data-i18n="press"></span>4</kbd><span>🤷</span><span data-i18n="abstention">Model abstained</span>
         </button>
       </div>
     </footer>
@@ -191,28 +198,213 @@
     const params = new URLSearchParams(location.search);
 
     const LABELS = {
-      accurate:      { text: '✅ 完全准确',       cls: 'bg-emerald-100 text-emerald-800', ring: 'ring-emerald-500' },
-      extrinsic_ok:  { text: '📘 合理扩展(无错)', cls: 'bg-blue-100 text-blue-800',       ring: 'ring-blue-500' },
-      hallucination: { text: '❌ 存在幻觉',       cls: 'bg-rose-100 text-rose-800',       ring: 'ring-rose-500' },
-      abstention:    { text: '🤷 模型弃权',       cls: 'bg-amber-100 text-amber-800',     ring: 'ring-amber-500' }
+      accurate:      { icon: '✅', cls: 'bg-emerald-100 text-emerald-800', ring: 'ring-emerald-500' },
+      extrinsic_ok:  { icon: '📘', cls: 'bg-blue-100 text-blue-800',       ring: 'ring-blue-500' },
+      hallucination: { icon: '❌', cls: 'bg-rose-100 text-rose-800',       ring: 'ring-rose-500' },
+      abstention:    { icon: '🤷', cls: 'bg-amber-100 text-amber-800',     ring: 'ring-amber-500' }
     };
     const KEY_TO_VERDICT = { '1': 'accurate', '2': 'extrinsic_ok', '3': 'hallucination', '4': 'abstention' };
 
+    // ========== 界面文字（英文 / 中文）==========
+    // 网页里带 data-i18n 的元素按这里的键取文字；两种语言的键必须一一对应
+    const STR = {
+      en: {
+        pageTitle: 'BioHallu Expert Annotation',
+        brandSuffix: ' Annotation',
+        welcome: 'Welcome to BioHallu Expert Annotation',
+        nameLabel: 'Enter your name or ID. It is used to save your progress and tell annotators apart.',
+        namePh: 'e.g. Dr. Wang or Expert_A',
+        nameError: 'Please enter your name or ID',
+        start: 'Start annotating',
+        doneTitle: 'Batch complete',
+        doneText: (b, n) => `You have labeled all ${n} items in ${b}. Please click “Export results” and send the downloaded file back to the project lead.`,
+        doneTextCloud: (b, n) => `You have labeled all ${n} items in ${b}. Your results sync to the cloud sheet automatically. Please also export a copy as a backup.`,
+        exportResults: 'Export results',
+        backToReview: 'Back to review',
+        batch: 'Batch',
+        annotator: 'Annotator name',
+        annotatorPh: 'Your name',
+        progress: 'Progress:',
+        unlabeledCount: n => `(${n} left)`,
+        filter: 'Filter items',
+        filterAll: 'All items',
+        filterUnlabeled: 'Unlabeled',
+        filterHallucination: 'Hallucinations',
+        importFile: 'Import',
+        retry: 'Try again',
+        dropHint: 'You can also drop a .jsonl file here, or use “Import” at the top right.',
+        prev: 'Previous',
+        next: 'Next',
+        openSource: 'Open the official database entry',
+        prompt: 'Prompt:',
+        gtTitle: 'Ground truth (official database)',
+        gtStandard: 'Use this as the sole reference standard',
+        gtNote: 'Function, location, reactions, interactions and keywords are excerpts. Something missing here is not necessarily an error; check the official entry linked above.',
+        refFact: 'Reference fact',
+        none: '(none)',
+        noRecord: '∅ (no record)',
+        yes: 'Yes',
+        no: 'No',
+        listSep: '; ',
+        respTitle: 'Model response to check',
+        selectTip: 'Select incorrect text below to add it to the evidence box',
+        truncated: 'Note: the model hit its output limit, so the original response ends here. Nothing is missing from the page.',
+        errTypes: 'Errors (optional):',
+        errNumber: 'Wrong number/length/exons',
+        errHierarchy: 'Wrong pathway/level',
+        errFabricated: 'Made-up location/cofactor/interaction',
+        errIdentity: 'Mixed-up ID/gene name',
+        evidence: 'Error evidence or note',
+        evidencePh: 'Selected text goes here, or type a note (optional, Enter to finish)',
+        clear: 'Clear',
+        press: '',
+        accurate: 'Fully accurate',
+        extrinsic_ok: 'Extra detail, no errors',
+        hallucination: 'Hallucination',
+        abstention: 'Model abstained',
+        notLabeled: 'Not labeled',
+        labeledAs: v => `Labeled: ${v}`,
+        switchedUser: (u, p, n) => `Switched to ${u}. The ${n} items labeled by ${p} are kept separately; change the name back to see them.`,
+        loadingItems: 'Loading items…',
+        loading: f => `Loading ${f}…`,
+        loadFailed: (f, why) => `Could not load ${f}: ${why}`,
+        errNoBatch: 'this batch is not on the site. Please choose another one at the top left',
+        errNetwork: 'the network connection failed',
+        errEmpty: 'the file is empty',
+        errLine: n => `line ${n} is not valid JSON`,
+        opened: (f, n, d) => `Opened ${f}: ${n} items, ${d} labeled`,
+        openFailed: (f, why) => `Could not read ${f}: ${why}`,
+        noneUnlabeled: 'No unlabeled items left. Showing all items.',
+        noneHallucination: 'No items labeled as hallucination yet. Showing all items.',
+        reachedEnd: n => `End of the list. Items still unlabeled: ${n}. You are now at the first one.`,
+        saved: 'Saved locally',
+        savedHint: 'Your progress is saved automatically, in this browser only',
+        syncing: n => `☁️ Syncing, ${n} left`,
+        syncOn: '☁️ Cloud sync is on',
+        synced: '☁️ Synced to the cloud sheet',
+        syncFailed: n => `⚠️ ${n} waiting to sync (saved locally, will retry)`,
+        noStorage: '⚠️ This browser blocks local saving. Export before you close the page.',
+        noItems: 'No items loaded yet',
+        exported: (d, n, f) => `Exported ${d} of ${n} labeled items: ${f}`
+      },
+      zh: {
+        pageTitle: 'BioHallu 专家标注平台',
+        brandSuffix: ' 专家标注台',
+        welcome: '欢迎进入 BioHallu 专家标注台',
+        nameLabel: '请输入您的姓名或代号（用于记录标注进度与区分多位专家结果）：',
+        namePh: '例如：Dr. Wang / Expert_A',
+        nameError: '请先填写姓名或代号',
+        start: '进入标注',
+        doneTitle: '本批已全部标完',
+        doneText: (b, n) => `${b} 的 ${n} 题都已标注。请点「导出结果」，把下载的文件发回给项目负责人。`,
+        doneTextCloud: (b, n) => `${b} 的 ${n} 题都已标注，结果会自动同步到云端表格。建议再导出一份留作备份。`,
+        exportResults: '导出结果',
+        backToReview: '返回检查',
+        batch: '批次',
+        annotator: '专家姓名',
+        annotatorPh: '专家姓名',
+        progress: '进度：',
+        unlabeledCount: n => `（未标：${n}）`,
+        filter: '筛选题目',
+        filterAll: '全部题目',
+        filterUnlabeled: '只看未标注',
+        filterHallucination: '只看已标幻觉',
+        importFile: '本地导入',
+        retry: '重新加载',
+        dropHint: '也可以把 .jsonl 文件拖进此窗口，或点击右上角「本地导入」',
+        prev: '上一题',
+        next: '下一题',
+        openSource: '打开官方数据库原网页核对',
+        prompt: '提问 Prompt：',
+        gtTitle: '官方数据库标准真值 (Ground Truth)',
+        gtStandard: '以此为唯一事实核验金标准',
+        gtNote: '功能、定位、反应、互作、关键词为节选，未列出不代表回答有误，可点上方官网链接核对。',
+        refFact: 'Reference Fact 摘要',
+        none: '（无）',
+        noRecord: '∅（无记录）',
+        yes: '是 (True)',
+        no: '否 (False)',
+        listSep: '；',
+        respTitle: '待核验的模型回答 (Model Response)',
+        selectTip: '鼠标划选下方错误文字，会自动填入证据框',
+        truncated: '注：这条回答因达到模型输出长度上限，原文到此中断，并非页面显示不全。',
+        errTypes: '错误点快选（选填）：',
+        errNumber: '数值/长度/外显子错',
+        errHierarchy: '通路/层级错位',
+        errFabricated: '定位/辅因子/互作捏造',
+        errIdentity: 'ID/基因名张冠李戴',
+        evidence: '错误证据或备注',
+        evidencePh: '划词自动填入错误证据，或填写备注（选填，回车结束输入）',
+        clear: '清空',
+        press: '按 ',
+        accurate: '完全准确',
+        extrinsic_ok: '合理扩展(无错)',
+        hallucination: '存在幻觉',
+        abstention: '模型弃权',
+        notLabeled: '待标注',
+        labeledAs: v => `已标：${v}`,
+        switchedUser: (u, p, n) => `已切换为 ${u}。${p} 标过的 ${n} 题单独保存着，改回原名即可看到。`,
+        loadingItems: '正在加载评测数据，请稍候…',
+        loading: f => `正在加载 ${f} …`,
+        loadFailed: (f, why) => `未能加载 ${f}：${why}`,
+        errNoBatch: '网站上没有这个批次，请在左上角换一个',
+        errNetwork: '网络连接失败',
+        errEmpty: '文件是空的',
+        errLine: n => `第 ${n} 行不是合法的 JSON`,
+        opened: (f, n, d) => `已打开 ${f}，共 ${n} 题，其中已标 ${d} 题`,
+        openFailed: (f, why) => `无法读取 ${f}：${why}`,
+        noneUnlabeled: '没有未标注的题了，已显示全部题目',
+        noneHallucination: '还没有标为幻觉的题，已显示全部题目',
+        reachedEnd: n => `已到最后一题，还有 ${n} 题没标，已跳到第一道未标的题`,
+        saved: '已保存在本地',
+        savedHint: '进度自动保存，只存在这个浏览器里',
+        syncing: n => `☁️ 正在同步，剩 ${n} 条`,
+        syncOn: '☁️ 云端同步已开启',
+        synced: '☁️ 已同步到云端表格',
+        syncFailed: n => `⚠️ ${n} 条待同步（已存本地，会自动重试）`,
+        noStorage: '⚠️ 浏览器禁止本地保存，关闭前请先导出',
+        noItems: '还没有加载题目',
+        exported: (d, n, f) => `已导出 ${d} / ${n} 题的结果：${f}`
+      }
+    };
     const DOMAIN_NAMES = {
-      gene_genomics: '基因与基因组学', protein_structure_function: '蛋白质结构与功能',
-      nucleic_acids_central_dogma: '核酸与中心法则', interactions_binding: '分子相互作用与结合',
-      small_molecules_biochemistry: '小分子与化学生物学', pathways_signaling: '代谢与信号通路'
+      en: {
+        gene_genomics: 'Genes and genomics', protein_structure_function: 'Protein structure and function',
+        nucleic_acids_central_dogma: 'Nucleic acids and central dogma', interactions_binding: 'Molecular interactions and binding',
+        small_molecules_biochemistry: 'Small molecules and chemical biology', pathways_signaling: 'Metabolic and signaling pathways'
+      },
+      zh: {
+        gene_genomics: '基因与基因组学', protein_structure_function: '蛋白质结构与功能',
+        nucleic_acids_central_dogma: '核酸与中心法则', interactions_binding: '分子相互作用与结合',
+        small_molecules_biochemistry: '小分子与化学生物学', pathways_signaling: '代谢与信号通路'
+      }
     };
-    // 真值字段的中文名和单位；没有列出的字段直接显示原字段名
+    // 真值字段的名称和单位；没有列出的字段直接显示原字段名
     const FIELD_NAMES = {
-      uid: 'NCBI Gene ID', symbol: '基因符号', description: '基因全称', organism: '物种', chromosome: '染色体',
-      maplocation: '染色体区带', exon_count: '外显子数',
-      acc: 'UniProt 登录号', gene: '基因名', protein_name: '蛋白名称', length: '序列长度 (aa)', mass: '分子量 (Da)',
-      function: '功能', locations: '亚细胞定位', catalytic: '催化反应', cofactors: '辅因子', interactions: '互作蛋白', keywords: '关键词',
-      cid: 'PubChem CID', title: '化合物名称', molecular_formula: '分子式', molecular_weight: '分子量 (g/mol)', xlogp: 'XLogP',
-      hbond_donors: '氢键供体数', hbond_acceptors: '氢键受体数',
-      stId: 'Reactome ID', displayName: '事件名称', schemaClass: '类型', parent_pathway: '父通路', top_pathway: '顶层通路', is_in_disease: '疾病相关'
+      en: {
+        uid: 'NCBI Gene ID', symbol: 'Gene symbol', description: 'Full gene name', organism: 'Organism', chromosome: 'Chromosome',
+        maplocation: 'Cytogenetic location', exon_count: 'Exon count',
+        acc: 'UniProt accession', gene: 'Gene name', protein_name: 'Protein name', length: 'Sequence length (aa)', mass: 'Molecular mass (Da)',
+        function: 'Function', locations: 'Subcellular location', catalytic: 'Catalytic activity', cofactors: 'Cofactors', interactions: 'Interacting proteins', keywords: 'Keywords',
+        cid: 'PubChem CID', title: 'Compound name', molecular_formula: 'Molecular formula', molecular_weight: 'Molecular weight (g/mol)', xlogp: 'XLogP',
+        hbond_donors: 'H-bond donors', hbond_acceptors: 'H-bond acceptors',
+        stId: 'Reactome ID', displayName: 'Event name', schemaClass: 'Event type', parent_pathway: 'Parent pathway', top_pathway: 'Top-level pathway', is_in_disease: 'Disease-related'
+      },
+      zh: {
+        uid: 'NCBI Gene ID', symbol: '基因符号', description: '基因全称', organism: '物种', chromosome: '染色体',
+        maplocation: '染色体区带', exon_count: '外显子数',
+        acc: 'UniProt 登录号', gene: '基因名', protein_name: '蛋白名称', length: '序列长度 (aa)', mass: '分子量 (Da)',
+        function: '功能', locations: '亚细胞定位', catalytic: '催化反应', cofactors: '辅因子', interactions: '互作蛋白', keywords: '关键词',
+        cid: 'PubChem CID', title: '化合物名称', molecular_formula: '分子式', molecular_weight: '分子量 (g/mol)', xlogp: 'XLogP',
+        hbond_donors: '氢键供体数', hbond_acceptors: '氢键受体数',
+        stId: 'Reactome ID', displayName: '事件名称', schemaClass: '类型', parent_pathway: '父通路', top_pathway: '顶层通路', is_in_disease: '疾病相关'
+      }
     };
+    let lang = 'en';      // 当前界面语言：en 或 zh
+    const t = (key, ...args) => { const v = STR[lang][key]; return typeof v === 'function' ? v(...args) : v; };
+    // 可以随语言切换重新翻译的错误
+    class AppError extends Error { constructor(key, ...args) { super(key); this.key = key; this.args = args; } }
+    const reason = err => err instanceof AppError ? t(err.key, ...err.args) : err.message === 'Failed to fetch' ? t('errNetwork') : err.message;
 
     let batches = [];     // 可选批次
     let batch = '';       // 当前批次文件名
@@ -224,6 +416,8 @@
     let drafts = {};      // prompt_id -> 还没提交的错误点和备注
     let lastSubmit = 0;
     let loadToken = 0;
+    let loadingText = () => t('loadingItems');   // 加载页当前显示的话，切换语言时重新生成
+    let saveState = '';
 
     // ---------- 本地保存 ----------
     // 无痕模式等情况下 localStorage 可能不可用：退回内存，并提醒及时导出
@@ -261,6 +455,36 @@
     const countDone = () => items.filter(it => ann[it.prompt_id]).length;
     const validBatch = b => typeof b === 'string' && /^[\w.-]+\.(jsonl|json|txt)$/i.test(b);
 
+    // ---------- 界面语言 ----------
+    // 默认英文；链接里加 &lang=zh 直接打开中文；用按钮切换后记在本浏览器里
+    function applyLang() {
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.title = t('pageTitle');
+      document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+      document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+      document.querySelectorAll('[data-i18n-label]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nLabel)));
+      document.querySelectorAll('.lang-btn').forEach(b => {
+        b.textContent = lang === 'zh' ? 'English' : '中文';
+        b.lang = lang === 'zh' ? 'en' : 'zh-CN';
+        b.title = lang === 'zh' ? 'Switch to English' : '切换为中文';
+        b.setAttribute('aria-label', b.title);
+      });
+      $('toast').classList.add('hidden');
+      $('loadingMsg').textContent = loadingText();
+      updateProgress();
+      showSaveStatus(saveState);
+      if (!$('doneModal').classList.contains('hidden')) fillDoneText();
+      render(true);
+    }
+    document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => {
+      b.blur();
+      lang = lang === 'zh' ? 'en' : 'zh';
+      save('biohallu_lang', lang);
+      if (params.has('lang')) setParam('lang', lang);
+      applyLang();
+      if (!$('nameModal').classList.contains('hidden')) $('modalNameInput').focus();
+    }));
+
     // ---------- 专家身份 ----------
     function askName() {
       $('nameModal').classList.remove('hidden');
@@ -288,14 +512,15 @@
       $('annotatorName').value = user;
       if (!items.length) return;
       openItems(items, batch);
-      if (prev && prevDone) toast(`已切换为 ${user}。${prev} 标过的 ${prevDone} 题单独保存着，改回原名即可看到。`, 7000);
+      if (prev && prevDone) toast(t('switchedUser', user, prev, prevDone), 7000);
     }
 
     // ---------- 加载题目 ----------
-    function showLoading(msg, canRetry) {
+    function showLoading(text, canRetry) {
+      loadingText = text;
       $('workspace').classList.add('hidden');
       $('loadingState').classList.remove('hidden');
-      $('loadingMsg').textContent = msg;
+      $('loadingMsg').textContent = text();
       $('retryBtn').classList.toggle('hidden', !canRetry);
     }
     function fillBatchSelect() {
@@ -306,14 +531,14 @@
       const token = ++loadToken;
       batch = name; items = []; view = [];
       fillBatchSelect(); updateProgress();
-      showLoading(`正在加载 ${name} …`);
+      showLoading(() => t('loading', name));
       try {
         const res = await fetch('./' + encodeURIComponent(name));
-        if (!res.ok) throw new Error(res.status === 404 ? '网站上没有这个批次，请在左上角换一个' : `HTTP ${res.status}`);
+        if (!res.ok) throw res.status === 404 ? new AppError('errNoBatch') : new Error(`HTTP ${res.status}`);
         const list = parseItems(await res.text());
         if (token === loadToken) openItems(list, name);
       } catch (err) {
-        if (token === loadToken) showLoading(`未能加载 ${name}：${err.message === 'Failed to fetch' ? '网络连接失败' : err.message}`, true);
+        if (token === loadToken) showLoading(() => t('loadFailed', name, reason(err)), true);
       }
     }
     $('retryBtn').addEventListener('click', () => loadBatch(batch));
@@ -326,14 +551,14 @@
     // 支持 JSONL（每行一题）和 JSON 数组
     function parseItems(text) {
       text = text.replace(/^\uFEFF/, '').trim();
-      if (!text) throw new Error('文件是空的');
+      if (!text) throw new AppError('errEmpty');
       let list;
       if (text[0] === '[') list = JSON.parse(text);
       else {
         list = [];
         text.split(/\r?\n/).forEach((line, i) => {
           if (!line.trim()) return;
-          try { list.push(JSON.parse(line)); } catch { throw new Error(`第 ${i + 1} 行不是合法的 JSON`); }
+          try { list.push(JSON.parse(line)); } catch { throw new AppError('errLine', i + 1); }
         });
       }
       list.forEach((it, i) => { if (!it.prompt_id) it.prompt_id = `row_${i + 1}`; });
@@ -348,8 +573,8 @@
         // 导入自己之前导出的结果文件：接着原批次继续标
         const h = list.map(it => it.human_annotation).find(Boolean);
         openItems(list, h && h.annotator === user && validBatch(h.batch) ? h.batch : file.name);
-        toast(`已打开 ${file.name}，共 ${items.length} 题，其中已标 ${countDone()} 题`);
-      } catch (err) { toast(`无法读取 ${file.name}：${err.message}`, 7000); }
+        toast(t('opened', file.name, items.length, countDone()));
+      } catch (err) { toast(t('openFailed', file.name, reason(err)), 7000); }
     }
     $('fileInput').addEventListener('change', e => { importFile(e.target.files[0]); e.target.value = ''; e.target.blur(); });
     document.addEventListener('dragover', e => e.preventDefault());
@@ -389,7 +614,7 @@
       e.target.blur();
       applyFilter();
       if (!view.length) {
-        toast(e.target.value === 'unlabeled' ? '没有未标注的题了，已显示全部题目' : '还没有标为幻觉的题，已显示全部题目');
+        toast(t(e.target.value === 'unlabeled' ? 'noneUnlabeled' : 'noneHallucination'));
         e.target.value = 'all';
         applyFilter();
       }
@@ -399,7 +624,7 @@
     function updateProgress() {
       const done = countDone();
       $('progressText').textContent = `${done} / ${items.length}`;
-      $('unlabeledCount').textContent = items.length - done;
+      $('unlabeledCount').textContent = t('unlabeledCount', items.length - done);
     }
 
     // ---------- 渲染 ----------
@@ -431,40 +656,43 @@
     }
 
     function valueText(v) {
-      if (v === '' || v === null || v === undefined) return '∅（无记录）';
-      if (v === true) return '是 (True)';
-      if (v === false) return '否 (False)';
+      if (v === '' || v === null || v === undefined) return t('noRecord');
+      if (v === true) return t('yes');
+      if (v === false) return t('no');
       return typeof v === 'object' ? JSON.stringify(v) : String(v);
     }
     function gtCard(key, v) {
       const list = Array.isArray(v) ? v : null;
-      const text = list ? list.map(valueText).join('；') : valueText(v);
+      const text = list ? list.map(valueText).join(t('listSep')) : valueText(v);
+      const name = FIELD_NAMES[lang][key];
       const card = document.createElement('div');
       card.className = `${text.length > 32 ? 'col-span-2' : 'col-span-1'} bg-slate-50 border border-slate-200 rounded-lg p-2.5 min-w-0`;
       const head = document.createElement('div');
       head.className = 'text-xs text-slate-500 break-words';
-      head.textContent = FIELD_NAMES[key] ? `${FIELD_NAMES[key]} · ${key}` : key;
+      head.textContent = !name ? key : lang === 'zh' ? `${name} · ${key}` : name;
+      head.title = key;
       const body = document.createElement('div');
       body.className = 'text-sm font-semibold text-slate-900 break-words mt-0.5';
-      if (list && !list.length) body.textContent = '∅（无记录）';
+      if (list && !list.length) body.textContent = t('noRecord');
       else if (list && text.length > 60) body.append(...list.map(x => { const d = document.createElement('div'); d.textContent = '• ' + valueText(x); return d; }));
       else body.textContent = text;
       card.append(head, body);
       return card;
     }
 
-    function render() {
+    function render(keepScroll) {
       if (!view.length) return;
+      const scroll = [$('gtPane').scrollTop, $('respPane').scrollTop, window.scrollY];
       const item = items[view[pos]], gt = item.ground_truth || {};
       $('itemIndexBadge').textContent = `${pos + 1} / ${view.length}`;
       $('promptIdBadge').textContent = item.prompt_id;
       $('dbBadge').textContent = item.source_db || 'DB';
-      $('domainBadge').textContent = DOMAIN_NAMES[item.domain] || item.domain || '';
+      $('domainBadge').textContent = DOMAIN_NAMES[lang][item.domain] || item.domain || '';
       const okUrl = /^https?:\/\//.test(item.source_url || '');
       $('sourceUrlLink').classList.toggle('hidden', !okUrl);
       if (okUrl) $('sourceUrlLink').href = item.source_url;
       $('promptText').textContent = item.prompt || '';
-      $('refFactText').textContent = item.reference_fact || '（无）';
+      $('refFactText').textContent = item.reference_fact || t('none');
       $('gtStructuredGrid').replaceChildren(...Object.entries(gt).map(([k, v]) => gtCard(k, v)));
       $('gtNote').classList.toggle('hidden', !('interactions' in gt));
       renderResponse(item.raw_response || '', $('rawResponseContainer'));
@@ -475,7 +703,7 @@
       document.querySelectorAll('.err-tag').forEach(cb => { cb.checked = (filled.error_tags || []).includes(cb.value); });
       $('evidenceInput').value = filled.note || '';
       const label = saved && LABELS[saved.verdict];
-      $('currentLabelBadge').textContent = label ? `已标：${label.text}` : '待标注';
+      $('currentLabelBadge').textContent = label ? t('labeledAs', `${label.icon} ${t(saved.verdict)}`) : t('notLabeled');
       $('currentLabelBadge').className = `text-xs font-bold px-3 py-1 rounded-full ${label ? label.cls : 'bg-slate-200 text-slate-600'}`;
       document.querySelectorAll('.verdict').forEach(b => {
         const on = !!label && b.dataset.verdict === saved.verdict;
@@ -485,8 +713,9 @@
       });
       $('prevBtn').disabled = pos === 0;
       $('nextBtn').disabled = pos === view.length - 1;
-      $('gtPane').scrollTop = $('respPane').scrollTop = 0;   // 换题后两栏都回到顶部
-      window.scrollTo(0, 0);
+      // 换题后两栏都回到顶部；只是切换语言时保持原位置
+      [$('gtPane').scrollTop, $('respPane').scrollTop] = keepScroll ? scroll : [0, 0];
+      window.scrollTo(0, keepScroll ? scroll[2] : 0);
     }
 
     // ---------- 证据与备注 ----------
@@ -561,7 +790,7 @@
         $('filterSelect').value = 'all';
         applyFilter();
         pos = view.findIndex(i => !ann[items[i].prompt_id]);
-        toast(`已到最后一题，还有 ${items.length - done} 题没标，已跳到第一道未标的题`);
+        toast(t('reachedEnd', items.length - done));
       }
       render();
     }
@@ -609,7 +838,7 @@
         for (let q; (q = load(QUEUE_KEY, [])).length;) {
           showSaveStatus('syncing');
           const res = await fetch(WEBHOOK_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(q[0]) });
-          if (!(await res.json()).ok) throw new Error('表格没有确认');
+          if (!(await res.json()).ok) throw new Error('not confirmed');
           save(QUEUE_KEY, load(QUEUE_KEY, []).filter(r => !sameRecord(r, q[0])));
           retryDelay = 20000;
         }
@@ -622,23 +851,24 @@
     }
     window.addEventListener('online', flushQueue);
 
-    function showSaveStatus(state) {
+    function showSaveStatus(state = '') {
+      saveState = state;
       const n = WEBHOOK_URL ? load(QUEUE_KEY, []).length : 0;
-      let text = '已自动保存在本浏览器', cls = 'text-slate-500';
-      if (WEBHOOK_URL) { text = n ? `☁️ 正在同步，剩 ${n} 条` : '☁️ 云端同步已开启'; cls = 'text-emerald-700'; }
-      if (WEBHOOK_URL && !n && countDone()) text = '☁️ 已同步到云端表格';
-      if (state === 'failed') { text = `⚠️ ${n} 条待同步（已存本地，会自动重试）`; cls = 'text-amber-700'; }
-      if (!storageOk) { text = '⚠️ 浏览器禁止本地保存，关闭前请先导出'; cls = 'text-rose-700'; }
+      let text = t('saved'), cls = 'text-slate-500 hidden sm:inline';
+      if (WEBHOOK_URL) { text = n ? t('syncing', n) : countDone() ? t('synced') : t('syncOn'); cls = 'text-emerald-700'; }
+      if (state === 'failed') { text = t('syncFailed', n); cls = 'text-amber-700'; }
+      if (!storageOk) { text = t('noStorage'); cls = 'text-rose-700'; }
       $('saveStatus').textContent = text;
       $('saveStatus').className = `text-xs font-medium ${cls}`;
+      $('saveStatus').title = WEBHOOK_URL || !storageOk ? '' : t('savedHint');
     }
     window.addEventListener('beforeunload', e => { if (!storageOk && countDone()) e.preventDefault(); });
 
     // ---------- 完成与导出 ----------
+    function fillDoneText() { $('doneText').textContent = t(WEBHOOK_URL ? 'doneTextCloud' : 'doneText', batch, items.length); }
     function showDone() {
-      $('doneText').textContent = WEBHOOK_URL
-        ? `${batch} 的 ${items.length} 题都已标注，结果会自动同步到云端表格。建议再导出一份留作备份。`
-        : `${batch} 的 ${items.length} 题都已标注。请点「导出结果」，把下载的文件发回给项目负责人。`;
+      fillDoneText();
+      $('toast').classList.add('hidden');
       $('doneModal').classList.remove('hidden');
       $('doneExport').focus();
     }
@@ -647,13 +877,13 @@
     $('exportBtn').addEventListener('click', e => { e.currentTarget.blur(); exportAnnotations(); });
 
     async function exportAnnotations() {
-      if (!items.length) return toast('还没有加载题目');
+      if (!items.length) return toast(t('noItems'));
       const lines = items.map(it => JSON.stringify({ ...it, human_annotation: ann[it.prompt_id] || null }));
       const clean = s => s.replace(/[\\/:*?"<>|\s]+/g, '_');
       const base = batch.replace(/\.(jsonl|json|txt)$/i, '');
       const name = `${base.startsWith('annotated_') ? '' : 'annotated_'}${clean(base)}_${clean(user || 'expert')}.jsonl`;
       const done = countDone();
-      if (await saveFile(name, lines.join('\n') + '\n')) toast(`已导出 ${done} / ${items.length} 题的结果：${name}`, 6000);
+      if (await saveFile(name, lines.join('\n') + '\n')) toast(t('exported', done, items.length, name), 6000);
     }
     async function saveFile(name, text) {
       const a = document.createElement('a');
@@ -667,11 +897,12 @@
     }
 
     // ---------- 启动 ----------
+    lang = [params.get('lang'), load('biohallu_lang', 'en')].find(l => l in STR) || 'en';
+    applyLang();
     window.addEventListener('DOMContentLoaded', async () => {
       user = (params.get('user') || load('biohallu_user', '') || '').trim().slice(0, 60);
       if (user) { save('biohallu_user', user); $('annotatorName').value = user; }
       else askName();
-      showSaveStatus();
       try {
         const r = await fetch('./batches.json', { cache: 'no-cache' });
         if (r.ok) batches = (await r.json()).filter(validBatch);
